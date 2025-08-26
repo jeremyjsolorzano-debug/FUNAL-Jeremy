@@ -1,0 +1,7 @@
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\bin\Debug\Proyecto_001.exe.config
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\bin\Debug\Proyecto_001.exe
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\bin\Debug\Proyecto_001.pdb
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\obj\Debug\Proyecto_001.csproj.AssemblyReference.cache
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\obj\Debug\Proyecto_001.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\obj\Debug\Proyecto_001.exe
+C:\Users\UPN\Downloads\proyecto\Proyecto_001\obj\Debug\Proyecto_001.pdb
